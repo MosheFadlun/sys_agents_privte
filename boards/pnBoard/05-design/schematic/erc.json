@@ -1,0 +1,983 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-21T12:02:19",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.4",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c30b446b-6088-54b5-8adc-96fcb61d4865",
+            "violations": [
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin D2 [nRESET, Input, Line]",
+                            "pos": {
+                                "x": 0.3429,
+                                "y": 0.6096
+                            },
+                            "uuid": "d36b30de-0765-5e89-a82e-826bb663d90b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Symbol 'D_TVS' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [D_TVS]",
+                            "pos": {
+                                "x": 0.3302,
+                                "y": 1.5875
+                            },
+                            "uuid": "730dc923-5f42-5190-a58b-2dbed3a5d5b0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol D2 [LED_ARGB]",
+                            "pos": {
+                                "x": 0.3429,
+                                "y": 1.3208
+                            },
+                            "uuid": "06934a86-3c08-5320-b71c-96bf0d33127c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'LED_ARGB' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D2 [LED_ARGB]",
+                            "pos": {
+                                "x": 0.3429,
+                                "y": 1.3208
+                            },
+                            "uuid": "06934a86-3c08-5320-b71c-96bf0d33127c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'FerriteBead_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol FB1 [FerriteBead_Small]",
+                            "pos": {
+                                "x": 0.4826,
+                                "y": 1.6891
+                            },
+                            "uuid": "2c6633b6-e6cd-571f-8f63-797fcb82968b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'L' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol L1 [L]",
+                            "pos": {
+                                "x": 0.5461,
+                                "y": 1.7145
+                            },
+                            "uuid": "93000a52-ef31-54a2-8496-9943a6f92870"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [nRF54L15-CAAA]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 0.7366
+                            },
+                            "uuid": "7a03e947-39e7-5554-99eb-b5f6bb184fae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'nRF54L15-CAAA' doesn't match copy in library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [nRF54L15-CAAA]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 0.7366
+                            },
+                            "uuid": "7a03e947-39e7-5554-99eb-b5f6bb184fae"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol Y1 [Crystal_GND24]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 1.27
+                            },
+                            "uuid": "16065f77-888c-5c63-a606-c18b9cba74b5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'Crystal_GND24' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol Y1 [Crystal_GND24]",
+                            "pos": {
+                                "x": 0.5969,
+                                "y": 1.27
+                            },
+                            "uuid": "16065f77-888c-5c63-a606-c18b9cba74b5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'L' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol L2 [L]",
+                            "pos": {
+                                "x": 0.6096,
+                                "y": 1.6637
+                            },
+                            "uuid": "7be8511f-6b87-5b39-a83c-5ca9a614e6f5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'L' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol L3 [L]",
+                            "pos": {
+                                "x": 0.6604,
+                                "y": 1.7272
+                            },
+                            "uuid": "8cd2150f-cbf5-5f23-b52e-8d35005785dd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'L' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol L4 [L]",
+                            "pos": {
+                                "x": 0.7239,
+                                "y": 1.6637
+                            },
+                            "uuid": "9b4ffdf5-a348-58b1-9a66-0284977de537"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Antenna_Chip' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol AE1 [Antenna_Chip]",
+                            "pos": {
+                                "x": 0.762,
+                                "y": 1.3081
+                            },
+                            "uuid": "b8639acc-55be-5a62-bd85-5a842b984e6d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'L' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol L5 [L]",
+                            "pos": {
+                                "x": 0.7747,
+                                "y": 1.6637
+                            },
+                            "uuid": "b11a720b-1612-50c9-bf6e-0d0542fbb73d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 0.8509,
+                                "y": 1.6637
+                            },
+                            "uuid": "91628e47-8f83-5ba1-abed-4cb134d83eea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol BT1 [Battery_Cell]",
+                            "pos": {
+                                "x": 0.8763,
+                                "y": 1.3462
+                            },
+                            "uuid": "85965525-5770-5047-adb1-0b4bb667c99a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'Battery_Cell' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol BT1 [Battery_Cell]",
+                            "pos": {
+                                "x": 0.8763,
+                                "y": 1.3462
+                            },
+                            "uuid": "85965525-5770-5047-adb1-0b4bb667c99a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R]",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 1.6764
+                            },
+                            "uuid": "91c587b0-c855-58aa-84a9-2ba4ce88549e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 1.3335
+                            },
+                            "uuid": "b514d237-c153-5f6d-afe2-53badf97a864"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [R]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 1.7018
+                            },
+                            "uuid": "9000ab58-0faa-55db-ba96-c3a9c048b920"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C10 [C]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 1.3335
+                            },
+                            "uuid": "9ac3af44-dacb-5cab-9570-74696fc5614f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R4 [R]",
+                            "pos": {
+                                "x": 1.0541,
+                                "y": 1.7018
+                            },
+                            "uuid": "a3a00a8b-c8d1-582e-9de2-300987de8d24"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R5 [R]",
+                            "pos": {
+                                "x": 1.1303,
+                                "y": 1.6891
+                            },
+                            "uuid": "29f79588-e279-5ce8-b215-982a9074cc1e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C11 [C]",
+                            "pos": {
+                                "x": 1.1557,
+                                "y": 1.3335
+                            },
+                            "uuid": "d4017ae0-ca40-581e-bf8a-e168323602ea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [nPM1304-CSP]",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.5842
+                            },
+                            "uuid": "f8fce87b-acde-5341-b554-4e93a034d648"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'nPM1304-CSP' doesn't match copy in library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [nPM1304-CSP]",
+                            "pos": {
+                                "x": 1.2319,
+                                "y": 0.5842
+                            },
+                            "uuid": "f8fce87b-acde-5341-b554-4e93a034d648"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C12 [C]",
+                            "pos": {
+                                "x": 1.2446,
+                                "y": 1.3335
+                            },
+                            "uuid": "2932345d-4f49-56ea-874e-6a87a258356f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C13 [C]",
+                            "pos": {
+                                "x": 1.3335,
+                                "y": 1.3335
+                            },
+                            "uuid": "f1d7b8fb-84cd-50f9-836b-638468521141"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [SW_Push]",
+                            "pos": {
+                                "x": 1.3589,
+                                "y": 1.6002
+                            },
+                            "uuid": "ccd6b1b1-065e-52d8-bb15-76892f2b4e17"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'SW_Push' doesn't match copy in library 'Switch'",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [SW_Push]",
+                            "pos": {
+                                "x": 1.3589,
+                                "y": 1.6002
+                            },
+                            "uuid": "ccd6b1b1-065e-52d8-bb15-76892f2b4e17"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C14 [C]",
+                            "pos": {
+                                "x": 1.4224,
+                                "y": 1.3335
+                            },
+                            "uuid": "c946931e-80a5-5ed6-b53a-66445bf5e1a2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C15 [C]",
+                            "pos": {
+                                "x": 1.5113,
+                                "y": 1.3589
+                            },
+                            "uuid": "81f7537e-5712-5826-a661-cfd597efb63e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Crystal' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol Y2 [Crystal]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 1.6002
+                            },
+                            "uuid": "e36ef54b-b856-56cf-a554-6852f96095bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C16 [C]",
+                            "pos": {
+                                "x": 1.6129,
+                                "y": 1.3589
+                            },
+                            "uuid": "4b26d887-351e-555f-a3fe-11622a5d6521"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C17 [C]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 1.3716
+                            },
+                            "uuid": "d451fe6b-cc1e-51ff-abd9-a1c674370629"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG1 [PWR_FLAG]",
+                            "pos": {
+                                "x": 1.7526,
+                                "y": 1.6002
+                            },
+                            "uuid": "01a9a55c-85ef-5e7b-8465-4a4140c13f07"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C18 [C]",
+                            "pos": {
+                                "x": 1.7907,
+                                "y": 1.3716
+                            },
+                            "uuid": "65617007-c8f1-5598-9446-09da65da9bfc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG2 [PWR_FLAG]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 1.6002
+                            },
+                            "uuid": "f2ef9c47-cd68-560e-8d31-5c5d22b0ccce"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C]",
+                            "pos": {
+                                "x": 1.8796,
+                                "y": 1.3335
+                            },
+                            "uuid": "507fddd0-e494-5270-a7e4-2511aa140519"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG3 [PWR_FLAG]",
+                            "pos": {
+                                "x": 1.8923,
+                                "y": 1.6002
+                            },
+                            "uuid": "7a73de23-bee1-5f95-b4ea-7461c58137e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [ICM-42605]",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.4318
+                            },
+                            "uuid": "d29b9cd6-156c-5987-b6f9-a6a085b1d5a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'ICM-42605' doesn't match copy in library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [ICM-42605]",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.4318
+                            },
+                            "uuid": "d29b9cd6-156c-5987-b6f9-a6a085b1d5a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C]",
+                            "pos": {
+                                "x": 1.9685,
+                                "y": 1.3335
+                            },
+                            "uuid": "299afff0-b6cf-50c0-a677-db76bcc001ee"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG4 [PWR_FLAG]",
+                            "pos": {
+                                "x": 1.9685,
+                                "y": 1.6002
+                            },
+                            "uuid": "ac8273f8-75e5-5af0-8b8e-fb6230fa8f15"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG5 [PWR_FLAG]",
+                            "pos": {
+                                "x": 2.0447,
+                                "y": 1.6002
+                            },
+                            "uuid": "43296fe6-dd87-534c-93e2-0825ec855a09"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C]",
+                            "pos": {
+                                "x": 2.0701,
+                                "y": 1.3716
+                            },
+                            "uuid": "6f9a1813-19d4-5d20-adea-8868e7232e30"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol TP1 [TestPoint]",
+                            "pos": {
+                                "x": 2.0955,
+                                "y": 1.6002
+                            },
+                            "uuid": "ec7b7017-d3a1-52a1-ab31-ef99bc577234"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'TestPoint' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP1 [TestPoint]",
+                            "pos": {
+                                "x": 2.0955,
+                                "y": 1.6002
+                            },
+                            "uuid": "ec7b7017-d3a1-52a1-ab31-ef99bc577234"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'pnBoard'",
+                    "items": [
+                        {
+                            "description": "Symbol TP2 [TestPoint]",
+                            "pos": {
+                                "x": 2.1463,
+                                "y": 1.6002
+                            },
+                            "uuid": "21c4b62b-8c2d-56ee-9b42-d10ab095f277"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "Symbol 'TestPoint' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP2 [TestPoint]",
+                            "pos": {
+                                "x": 2.1463,
+                                "y": 1.6002
+                            },
+                            "uuid": "21c4b62b-8c2d-56ee-9b42-d10ab095f277"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 1.3716
+                            },
+                            "uuid": "1d55401a-d19b-530c-b57c-5c75b8c48e01"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TestPoint' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP3 [TestPoint]",
+                            "pos": {
+                                "x": 2.1971,
+                                "y": 1.6002
+                            },
+                            "uuid": "a276100e-c6a6-5278-88b4-43d6f23fc86c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C]",
+                            "pos": {
+                                "x": 2.2479,
+                                "y": 1.3716
+                            },
+                            "uuid": "a6fd326a-61cc-55ba-9b64-3e8df39c0c42"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TestPoint' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP4 [TestPoint]",
+                            "pos": {
+                                "x": 2.2479,
+                                "y": 1.6002
+                            },
+                            "uuid": "2b772136-9490-52ee-a6b6-3823f884de0d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TestPoint' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP5 [TestPoint]",
+                            "pos": {
+                                "x": 2.2987,
+                                "y": 1.6002
+                            },
+                            "uuid": "3ef9c998-1bfd-52d6-903a-2314b2d59b7d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C]",
+                            "pos": {
+                                "x": 2.3368,
+                                "y": 1.3716
+                            },
+                            "uuid": "16338a68-8eed-55bf-a491-963475c6f7f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TestPoint' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP6 [TestPoint]",
+                            "pos": {
+                                "x": 2.3495,
+                                "y": 1.6002
+                            },
+                            "uuid": "09741339-fe92-5d8d-9626-685dbcd30d75"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'Conn_ARM_SWD_TagConnect_TC2030-NL' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [Conn_ARM_SWD_TagConnect_TC2030-NL]",
+                            "pos": {
+                                "x": 2.3749,
+                                "y": 0.4953
+                            },
+                            "uuid": "d7608689-a7d2-514c-aa16-0f8bde5cf213"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TestPoint' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP7 [TestPoint]",
+                            "pos": {
+                                "x": 2.4003,
+                                "y": 1.6002
+                            },
+                            "uuid": "47117044-94ce-5dd7-abf9-83e3ef59bacb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C]",
+                            "pos": {
+                                "x": 2.4257,
+                                "y": 1.3716
+                            },
+                            "uuid": "5745235a-c3ad-560a-9498-c294be8e78c3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'TestPoint' doesn't match copy in library 'Connector'",
+                    "items": [
+                        {
+                            "description": "Symbol TP8 [TestPoint]",
+                            "pos": {
+                                "x": 2.4511,
+                                "y": 1.6002
+                            },
+                            "uuid": "dbebd152-e861-5059-b279-ee96be584c75"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C]",
+                            "pos": {
+                                "x": 2.5273,
+                                "y": 1.3716
+                            },
+                            "uuid": "9ccc330f-2a4c-575c-9353-ad8096a286cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "pnboard.kicad_sch"
+}

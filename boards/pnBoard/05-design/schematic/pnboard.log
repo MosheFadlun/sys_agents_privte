@@ -1,0 +1,122 @@
+WARNING: KICAD_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap_external>:759=>C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap>:491]
+WARNING: KICAD6_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap_external>:759=>C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap>:491]
+WARNING: KICAD7_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap_external>:759=>C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap>:491]
+WARNING: KICAD8_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap_external>:759=>C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap>:491]
+WARNING: KICAD9_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap_external>:759=>C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap>:491]
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: Missing tag on TestPoint instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag viueeD3oWq generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag uP7FhgkRk_ generated for TestPoint.
+WARNING: Missing tag on D_TVS instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag GLzC6gSAyn generated for D_TVS.
+WARNING: Missing tag on Battery_Cell instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag BrFg0_vHKX generated for Battery_Cell.
+WARNING: Missing tag on nPM1304-CSP instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag NSn1KbckTB generated for nPM1304-CSP.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag dtIqY23fvD generated for C.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag gMVG1q51SZ generated for C.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag dh2Y1qgmo8 generated for C.
+WARNING: Missing tag on R instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag 3KyG4M7qRo generated for R.
+WARNING: Missing tag on L instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag mI0_IuuTkV generated for L.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag Jn6hBdv0cY generated for C.
+WARNING: Missing tag on R instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag DuJvFfOYDi generated for R.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag Bt8vxFbjY1 generated for C.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag iV_KYNoWq5 generated for C.
+WARNING: Missing tag on R instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag KJN6vRSCU4 generated for R.
+WARNING: Missing tag on R instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag YeY53JyP19 generated for R.
+WARNING: Missing tag on SW_Push instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag SdbEEpPFdl generated for SW_Push.
+WARNING: Missing tag on LED_ARGB instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag 7cHpS6Cl3C generated for LED_ARGB.
+WARNING: Missing tag on PWR_FLAG instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:142.
+WARNING: Random tag cHGkJH0iKT generated for PWR_FLAG.
+WARNING: Missing tag on PWR_FLAG instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:142.
+WARNING: Random tag pLAqaweK1w generated for PWR_FLAG.
+WARNING: Missing tag on PWR_FLAG instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:142.
+WARNING: Random tag SYZgS0yOxK generated for PWR_FLAG.
+WARNING: Missing tag on PWR_FLAG instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:142.
+WARNING: Random tag hAFmSmTfek generated for PWR_FLAG.
+WARNING: Missing tag on PWR_FLAG instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:142.
+WARNING: Random tag 8CssgW839f generated for PWR_FLAG.
+WARNING: Missing tag on nRF54L15-CAAA instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag 3lBwtbDfR6 generated for nRF54L15-CAAA.
+WARNING: Missing tag on FerriteBead_Small instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag i8vHxzxoo9 generated for FerriteBead_Small.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag VPXZUrvaOW generated for C.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag zTWRWaeART generated for C.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag U8s77vJpMt generated for C.
+WARNING: Missing tag on L instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag 8RfRcydbSl generated for L.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag 4oiH8gzfB4 generated for C.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag h9UXJ1uUbs generated for C.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag EzYuPwQbvn generated for C.
+WARNING: Missing tag on Crystal_GND24 instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag nCeiODXZ0D generated for Crystal_GND24.
+WARNING: Missing tag on Crystal instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag DQSSK686FY generated for Crystal.
+WARNING: Missing tag on L instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag ubEDVnjeAP generated for L.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag hmQwH6lTyR generated for C.
+WARNING: Missing tag on L instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag RxXUwgWAd2 generated for L.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag sr0uCPaPNx generated for C.
+WARNING: Missing tag on L instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag sw5Dw7gZXc generated for L.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag x_5frnn_th generated for C.
+WARNING: Missing tag on R instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag 7xvTaDJXDI generated for R.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag BKWQz4u1L_ generated for C.
+WARNING: Missing tag on Antenna_Chip instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag qOlbCw6VRg generated for Antenna_Chip.
+WARNING: Missing tag on ICM-42605 instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag YmvoY48vKq generated for ICM-42605.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag rNLcIPj3pj generated for C.
+WARNING: Missing tag on C instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag _zQAYOAEfO generated for C.
+WARNING: Missing tag on Conn_ARM_SWD_TagConnect_TC2030-NL instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag RN5as9TDOg generated for Conn_ARM_SWD_TagConnect_TC2030-NL.
+WARNING: Missing tag on TestPoint instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag 9xYs0KYeBT generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag 5ASci8UC_M generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag GUCAc75Zmr generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag ezEFq_f7kh generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag X6mFRS6dmt generated for TestPoint.
+WARNING: Missing tag on TestPoint instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\pnboard.py:32.
+WARNING: Random tag laMOFlHABj generated for TestPoint.
+WARNING: Missing tag on  instantiated at C:\Users\HW\Documents\Project\SpongeBOB\Hardware\boards\pnBoard\05-design\schematic\<frozen importlib._bootstrap>:491.
+INFO: 111 warnings found while generating netlist.
+INFO: 0 errors found while generating netlist.
+
+INFO: 111 warnings found while generating schematic.
+INFO: 0 errors found while generating schematic.
+

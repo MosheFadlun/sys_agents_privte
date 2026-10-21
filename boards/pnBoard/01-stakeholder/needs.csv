@@ -1,0 +1,42 @@
+id,stakeholder,need,source,priority
+N-001,"Product owner (Playermaker, assumed)",A wearable sensor that a player wears to measure his movement during a sports session (assumed uSensor successor; purpose not yet confirmed).,Assumption by main session 2026-10-21; OQ-1 open,TBD
+N-002,Coach / companion app,Record IMU sessions of 1.5 h at 1000 samples/s.,"G-05, user 2026-10-18",must
+N-003,Coach / companion app,"Raw data is streamed live over BLE (stream over BLE, or keep small results and send at session end).","G-05 + G-08, user 2026-10-18",must
+N-004,Product owner,No external flash: only small results/buffers are kept in the nRF54L15 internal memory.,"G-08, user 2026-10-18",must
+N-005,Product owner,Some of the algorithms shall run on the device.,"G-07, user 2026-10-18; which ones: OQ-16",must
+N-006,Player / logistics,After 6 months in standby the battery shall still hold enough charge for one full 1.5 h session.,"G-06, user 2026-10-18",must
+N-007,Product owner,The device shall use a lithium-ion (Li-ion / LiPo) battery of 45 mAh.,"G-01, user 2026-10-18",must
+N-008,Product owner,The device shall include a TDK InvenSense ICM-42605 IMU (6-axis accelerometer + gyroscope).,"G-02, user 2026-10-18",must
+N-009,Product owner,The MCU shall be the Nordic nRF54L15.,"G-03, user 2026-10-18",must
+N-010,Product owner,nRF54L15 package: WLCSP.,"G-04, user 2026-10-18 (answer to OQ-11)",must
+N-011,Product owner,PMIC: Nordic nPM1304 (charger + bucks + load switches + fuel gauge).,"G-09, user 2026-10-18",must
+N-012,Production line,UART TX/RX shall be available for debugging on the production line.,"G-10, user 2026-10-18",must
+N-013,Production line,"Test pads with power and SWD next to the UART pads, for a pogo-pin fixture.","G-10 note, user 2026-10-18",must
+N-014,Player / charging case,"Each case holds two sensors; the case charges the sensors through contacts, so being in the case means charging power is present.","G-11, user 2026-10-18 (answer to OQ-3, OQ-18)",must
+N-015,Player,A sensor inside the case shall not operate (stays in its lowest-power state) and wakes when taken out.,"G-11, user 2026-10-18",must
+N-016,Player,UX/UI works like the current uSensor HW V2.0: one RGB LED and one button.,"G-12, user 2026-10-18",must
+N-017,Player,"No display, buzzer or vibration motor.","G-12, user 2026-10-18",must
+N-018,Player,The button is the only way to power on from full power-off.,"G-12, user 2026-10-18 (uSensor REQ-BTN-2, REQ-PWR-3)",must
+N-019,Player,"Button click shows a one-shot battery-level indication, then back to idle.","G-12, user 2026-10-18 (uSensor REQ-LED-4)",must
+N-020,Player,Long press 3 s shuts down and ends the session.,"G-12, user 2026-10-18 (uSensor HW V2.0 button table)",must
+N-021,Player,5 clicks in 1 s with a report pending deletes the report.,"G-12, user 2026-10-18 (uSensor HW V2.0 button table)",must
+N-022,Service / engineering,3x long-click enters engineering serial mode (engineering units only).,"G-12, user 2026-10-18 (uSensor REQ-BTN-3); interface open: OQ-22",should
+N-023,Player,Auto shutdown at VBAT <= 3150 mV unless charging.,"G-12, user 2026-10-18 (uSensor REQ-BATT-2)",must
+N-024,Coach / companion app,"BLE name Soccer<last 2 MAC bytes>, no pairing.","G-12, user 2026-10-18 (uSensor REQ-BLE-1, REQ-BLE-3)",must
+N-025,Coach / companion app,BLE advertising while on and not connected.,"G-12, user 2026-10-18 (uSensor REQ-BLE-2); interval and timeout: OQ-23",must
+N-026,Coach / companion app,Battery percentage reported to the app on connect; button press/release events notified to the app.,"G-12, user 2026-10-18 (uSensor REQ-BATT-1, button table)",must
+N-027,Product owner,I will change the color and the blink pattern.,"G-12 amendment, user 2026-10-18; OQ-24",must
+N-028,Player / coach,Wireless range for the BLE link (value not given).,"OQ-5 (raised 2026-10-18, unanswered)",TBD
+N-029,Player,Number of 1.5 h sessions per charge (value not given).,"OQ-13 (partial answer via G-06, user 2026-10-18)",TBD
+N-030,Player,"How the device wakes from standby to start a session, and what 'on' means after leaving the case or a button press.","OQ-15, OQ-23 (raised 2026-10-18, unanswered)",TBD
+N-031,Player,"Board size, enclosure and button position (not given).","OQ-6 (raised 2026-10-18, unanswered)",TBD
+N-032,Player,"Operating and charging temperature, IP rating, drops and ESD exposure (not given).","OQ-7 (raised 2026-10-18, unanswered)",TBD
+N-033,Compliance (radio),Radio approvals and Bluetooth qualification for the target markets (markets not given).,Life-cycle stakeholder identified by agent 2026-10-21; not yet confirmed by user,TBD
+N-034,Compliance (battery safety) / logistics,"Li-ion cell protected against over-charge, over-discharge and short circuit, and shippable as a lithium battery product.",G-01 engineering note 2026-10-18; OQ-17; transport rules identified by agent 2026-10-21,must
+N-035,Compliance (end of life),Battery and electronics disposal rules of the target markets (markets not given).,Life-cycle stakeholder identified by agent 2026-10-21; not yet confirmed by user,TBD
+N-036,Business,"Quantity, target BOM cost, assembly house and deadline (not given).","OQ-8 (raised 2026-10-18, unanswered)",TBD
+N-037,Product owner,Measurable bench results that make the prototype accepted (not given).,"OQ-9 (raised 2026-10-18, unanswered)",TBD
+N-038,Player / charging case,Must the case tell the left and right sensors apart?,OQ-18 (part still open after user answer 2026-10-18),TBD
+N-039,Player,"If the case battery is empty, a sensor in the case looks 'out' of the case: fallback behaviour needed.","OQ-19 (raised 2026-10-18, unanswered)",TBD
+N-040,Logistics / warehouse,"Store and ship the sensors for up to 6 months in a storage state, then still run one full session.","G-06, user 2026-10-18 (uSensor REQ-BATT-4 shipping mode as reference)",must
+N-041,Coach / companion app,Acceptable data loss when the BLE link drops during a live-streamed session (not given).,Raised by agent 2026-10-21 from G-05/G-08 engineering note; not yet asked,TBD
