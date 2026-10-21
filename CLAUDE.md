@@ -57,6 +57,11 @@ questions to the user, checks the outputs, and updates STATUS.md. Use `/hw-new`,
 | Manufacturing & test engineering: process flow, fixtures, production test, PFMEA | `mfg-engineering` | 12-npi/manufacturing/ |
 | DFx review: DFM, DFA, DFT, DFS, cost, across all disciplines | `dfm` | 12-npi/dfm/ |
 
+**Documentation**
+| Area | Agent | Output |
+|---|---|---|
+| Readable shared doc of another agent's outcome (presents only, never authors) | `doc-writer` | Claude Doc (source files stay the record) |
+
 ## Technical reviews (the gates)
 | Review | Entry | Baseline created |
 |---|---|---|
